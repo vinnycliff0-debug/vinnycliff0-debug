@@ -78,8 +78,4 @@ Here are some ideas to get you started:
 - 🌱 I’m currently learning programming
 - 👯 I’m looking to collaborate together with other programmers
 - 🤔 I’m looking for help with 
-- 💬 Ask me about WEB Development
-- 📫 How to reach me: through github Account
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
 
